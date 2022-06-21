@@ -16,6 +16,24 @@
       "message": "That is the initial import. It lacks proper go/android3p compliance. MODULE_LICENSE_APACHE2, METADATA, OWNERS ... basically what you did in ag/18803526\n\nso, does _not_ look good from third-party perspective. \n\nSuggestion: put a change on top in the same topic or relation chain to address this.",
       "revId": "41ad18dfefd9f807e798ffee08323c84eaa8a9e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01ebefc0_10112626",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2022-06-21T19:16:15Z",
+      "side": 1,
+      "message": "CL:2133321",
+      "parentUuid": "5ad11ea9_ca6e8714",
+      "revId": "41ad18dfefd9f807e798ffee08323c84eaa8a9e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
