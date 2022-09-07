@@ -1,0 +1,26 @@
+package {
+    default_applicable_licenses: ["external_python_absl_license"],
+}
+
+// Added automatically by a large-scale-change
+// See: http://go/android-license-faq
+license {
+    name: "external_python_absl_license",
+    visibility: [":__subpackages__"],
+    license_kinds: [
+        "SPDX-license-identifier-Apache-2.0",
+    ],
+    license_text: [
+        "LICENSE",
+    ],
+}
+
+python_library_host {
+    name: "absl-py",
+    srcs: [
+        "absl/*.py",
+        "absl/flags/*.py",
+        "absl/logging/*.py",
+        "absl/testing/*.py",
+    ],
+}
