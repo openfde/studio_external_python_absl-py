@@ -69,6 +69,30 @@
       },
       "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "adbd4bc8_d6b6dc5e",
+        "filename": "absl/import_helper/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2022-09-07T20:02:20Z",
+      "side": 1,
+      "message": "that was a workaround, not a proper solution. so I would love to see if there\u0027s a better solution.\n\nConsulting the Soong team / build team SGTM.",
+      "parentUuid": "5259d76b_43fb6b0a",
+      "range": {
+        "startLine": 15,
+        "startChar": 2,
+        "endLine": 15,
+        "endChar": 27
+      },
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
