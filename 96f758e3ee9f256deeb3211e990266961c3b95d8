@@ -45,6 +45,30 @@
       },
       "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5259d76b_43fb6b0a",
+        "filename": "absl/import_helper/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1794306
+      },
+      "writtenOn": "2022-09-07T18:58:08Z",
+      "side": 1,
+      "message": "atest also has this issue and solved in the same way\nhttps://android-review.googlesource.com/c/platform/tools/asuite/+/1989906/\nBut yes, we may need to consult Soong team first.",
+      "parentUuid": "161e2114_c5ae69b7",
+      "range": {
+        "startLine": 15,
+        "startChar": 2,
+        "endLine": 15,
+        "endChar": 27
+      },
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
