@@ -1,0 +1,94 @@
+package {
+    default_applicable_licenses: ["external_python_absl_license"],
+}
+
+// Added automatically by a large-scale-change
+// See: http://go/android-license-faq
+license {
+    name: "external_python_absl_license",
+    visibility: [":__subpackages__"],
+    license_kinds: [
+        "SPDX-license-identifier-Apache-2.0",
+    ],
+    license_text: [
+        "LICENSE",
+    ],
+}
+
+// python_library_host {
+//     name: "absl-py-app",
+//     srcs: [
+//         "absl/app.py",
+//         "absl/command_name.py",
+//     ],
+//     libs: [
+//         "absl-py-flags",
+//         "absl-py-logging",
+//     ],
+//     visibility: ["//visibility:public"],
+// }
+
+// python_library_host {
+//     name: "absl-py-flags",
+//     srcs: [
+//         "absl/flags/__init__.py",
+//         "absl/flags/_argument_parser.py",
+//         "absl/flags/_defines.py",
+//         "absl/flags/_exceptions.py",
+//         "absl/flags/_flag.py",
+//         "absl/flags/_flagvalues.py",
+//         "absl/flags/_helpers.py",
+//         "absl/flags/_validators.py",
+//         "absl/flags/_validators_classes.py",
+//     ],
+//     visibility: ["//visibility:public"],
+// }
+
+// python_library_host {
+//     name: "absl-py-logging",
+//     srcs: [
+//         "absl/logging/__init__.py",
+//         "absl/logging/converter.py",
+//     ],
+//     libs: [
+//         "absl-py-flags",
+//     ],
+//     visibility: ["//visibility:public"],
+// }
+
+// python_library_host {
+//     name: "absl-py-testing",
+//     srcs: [
+//         "absl/testing/__init__.py",
+//         "absl/testing/absltest.py",
+//         "absl/testing/flagsaver.py",
+//         "absl/testing/parameterized.py",
+//         "absl/testing/xml_reporter.py",
+//     ],
+//     libs: [
+//         "absl-py-app",
+//         "absl-py-flags",
+//         "absl-py-logging",
+//     ],
+//     visibility: ["//visibility:public"],
+// }
+
+python_library {
+    name: "absl-py",
+    host_supported: true,
+    srcs: [
+        "absl/*.py",
+        "absl/flags/*.py",
+        "absl/logging/*.py",
+        "absl/testing/*.py",
+        "absl/import_helper/*.py",
+    ],
+    version: {
+        py2: {
+            enabled: false,
+        },
+        py3: {
+            enabled: true,
+        },
+    },
+}
