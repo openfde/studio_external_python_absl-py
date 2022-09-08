@@ -3,6 +3,40 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a9475882_afd3857f",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2022-09-08T12:23:00Z",
+      "side": 1,
+      "message": "Is this ever on the device? I would argue that this should be host-only?",
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7790461d_1ce95a1e",
+        "filename": "absl/import_helper/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2022-09-08T12:23:00Z",
+      "side": 1,
+      "message": "is that an upstream file?",
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "161e2114_c5ae69b7",
         "filename": "absl/import_helper/__init__.py",
         "patchSetId": 4
