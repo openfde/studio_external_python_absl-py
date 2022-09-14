@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "29e9e120_dfe2132c",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-09-14T17:53:58Z",
+      "side": 1,
+      "message": "py2 disabled and py3 enabled are the defaults, remove this.",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 6
+      },
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7790461d_1ce95a1e",
         "filename": "absl/import_helper/__init__.py",
         "patchSetId": 4
