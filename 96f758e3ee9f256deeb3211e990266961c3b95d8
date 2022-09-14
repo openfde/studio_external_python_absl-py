@@ -150,6 +150,30 @@
       },
       "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c26d178_882e183d",
+        "filename": "absl/import_helper/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-09-14T20:22:03Z",
+      "side": 1,
+      "message": "I believe this won\u0027t be necessary if you add `embedded_launcher: true` to the `py_binary` that uses this library, due to differences on how embedded/non-embedded binaries are built in soong. I\u0027m working on fixing the non-embedded version in b/245583294 though.",
+      "parentUuid": "adbd4bc8_d6b6dc5e",
+      "range": {
+        "startLine": 15,
+        "startChar": 2,
+        "endLine": 15,
+        "endChar": 27
+      },
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
