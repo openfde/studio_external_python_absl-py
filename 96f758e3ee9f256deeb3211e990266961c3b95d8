@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c89489b0_5cd1a595",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1794306
+      },
+      "writtenOn": "2022-10-05T09:23:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a9475882_afd3857f",
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "29e9e120_dfe2132c",
@@ -41,6 +59,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b729f28a_188aa643",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1794306
+      },
+      "writtenOn": "2022-10-05T09:23:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "29e9e120_dfe2132c",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 6
+      },
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7790461d_1ce95a1e",
@@ -54,6 +96,24 @@
       "writtenOn": "2022-09-08T12:23:00Z",
       "side": 1,
       "message": "is that an upstream file?",
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c6f2f86_ebd94e06",
+        "filename": "absl/import_helper/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1794306
+      },
+      "writtenOn": "2022-10-05T09:23:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7790461d_1ce95a1e",
       "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -166,6 +226,54 @@
       "side": 1,
       "message": "I believe this won\u0027t be necessary if you add `embedded_launcher: true` to the `py_binary` that uses this library, due to differences on how embedded/non-embedded binaries are built in soong. I\u0027m working on fixing the non-embedded version in b/245583294 though.",
       "parentUuid": "adbd4bc8_d6b6dc5e",
+      "range": {
+        "startLine": 15,
+        "startChar": 2,
+        "endLine": 15,
+        "endChar": 27
+      },
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec1346e1_8a34c95b",
+        "filename": "absl/import_helper/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1794306
+      },
+      "writtenOn": "2022-10-05T09:23:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1fb1426_6fa38c36",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 143
+      },
+      "revId": "96f758e3ee9f256deeb3211e990266961c3b95d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2189e6ab_ba162291",
+        "filename": "absl/import_helper/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1794306
+      },
+      "writtenOn": "2022-10-05T09:23:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c26d178_882e183d",
       "range": {
         "startLine": 15,
         "startChar": 2,
