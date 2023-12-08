@@ -34,6 +34,24 @@
       "parentUuid": "d5a5761a_eb82f770",
       "revId": "9b59dfafa4feebe8edbfbbc687ea89ebadb2b12b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bedadff3_e7873395",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2023-12-08T19:34:24Z",
+      "side": 1,
+      "message": "Upstream is at 2.0.0 right now. I am not sure if compatibility level changes, so I filed a bug instead:\n\nhttps://github.com/abseil/abseil-py/issues/263",
+      "parentUuid": "8a52520e_d49e7ea5",
+      "revId": "9b59dfafa4feebe8edbfbbc687ea89ebadb2b12b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
