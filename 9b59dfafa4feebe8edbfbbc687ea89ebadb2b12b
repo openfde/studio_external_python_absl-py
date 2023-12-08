@@ -16,6 +16,24 @@
       "message": "Consider sending this actually upstream?",
       "revId": "9b59dfafa4feebe8edbfbbc687ea89ebadb2b12b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a52520e_d49e7ea5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2023-12-08T19:22:06Z",
+      "side": 1,
+      "message": "Sure. But I think even if we do that, it would be for the next version.",
+      "parentUuid": "d5a5761a_eb82f770",
+      "revId": "9b59dfafa4feebe8edbfbbc687ea89ebadb2b12b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
