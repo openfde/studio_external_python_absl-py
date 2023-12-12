@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36fa34b5_fe34608e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2023-12-12T23:50:00Z",
+      "side": 1,
+      "message": "This is not on BCR. We want 1.4.0 for now. b/316036405",
+      "revId": "153e47022fabc8a491c386a10b9c8199cbf226e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
