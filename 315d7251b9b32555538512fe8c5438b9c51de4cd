@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c177bc7d_2c61fdd4",
+        "filename": "absl/flags/BUILD",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1961395
+      },
+      "writtenOn": "2024-04-11T10:38:15Z",
+      "side": 1,
+      "message": "It seems that the build break comes from this, but not sure why `@rules_python` is not visible when it\u0027s being registered [here](https://cs.android.com/android/kernel/superproject/+/common-android-mainline:build/kernel/kleaf/bzlmod/bazel.MODULE.bazel;l\u003d163-166). Does the definition order matter? i.e. should `abseil-py` be declared after `rules_python`?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 56
+      },
+      "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
