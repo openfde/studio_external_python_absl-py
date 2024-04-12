@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "488ee0b6_6e68df51",
+        "filename": "MODULE.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-04-12T00:33:19Z",
+      "side": 1,
+      "message": "This is missing a bazel_dep dependency",
+      "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c177bc7d_2c61fdd4",
         "filename": "absl/flags/BUILD",
         "patchSetId": 3
@@ -38,6 +55,30 @@
       "side": 1,
       "message": "Definition order does NOT matter in MODULE.bazel. I am probably not using bzlmod correctly...",
       "parentUuid": "c177bc7d_2c61fdd4",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 56
+      },
+      "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa2f0af7_50eca2ee",
+        "filename": "absl/flags/BUILD",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-04-12T00:33:19Z",
+      "side": 1,
+      "message": "It is actually a bug from upstream. See my other comment.",
+      "parentUuid": "8ce33006_861d5a2a",
       "range": {
         "startLine": 1,
         "startChar": 0,
