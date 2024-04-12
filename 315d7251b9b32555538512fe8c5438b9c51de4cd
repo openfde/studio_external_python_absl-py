@@ -87,6 +87,30 @@
       },
       "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c45a9a54_96fcb81f",
+        "filename": "absl/flags/BUILD",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-04-12T00:36:21Z",
+      "side": 1,
+      "message": "Never mind; the BUILD.bazel file is created by me, so I need to re-apply the patches from BCR.",
+      "parentUuid": "fa2f0af7_50eca2ee",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 56
+      },
+      "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
