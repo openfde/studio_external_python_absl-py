@@ -22,6 +22,30 @@
       },
       "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ce33006_861d5a2a",
+        "filename": "absl/flags/BUILD",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-04-12T00:31:26Z",
+      "side": 1,
+      "message": "Definition order does NOT matter in MODULE.bazel. I am probably not using bzlmod correctly...",
+      "parentUuid": "c177bc7d_2c61fdd4",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 56
+      },
+      "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
