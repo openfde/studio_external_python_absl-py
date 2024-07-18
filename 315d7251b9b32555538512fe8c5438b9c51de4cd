@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f40d6d8_b123f571",
+        "filename": "MODULE.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-07-18T00:58:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "488ee0b6_6e68df51",
+      "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c177bc7d_2c61fdd4",
@@ -127,6 +145,30 @@
       "side": 1,
       "message": "Actually, BCR is not updated so we can\u0027t update yet.\n\nhttps://registry.bazel.build/modules/abseil-py",
       "parentUuid": "c45a9a54_96fcb81f",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 56
+      },
+      "revId": "315d7251b9b32555538512fe8c5438b9c51de4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a195020_d53e8269",
+        "filename": "absl/flags/BUILD",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-07-18T00:58:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c561d9c_f4eb53ed",
       "range": {
         "startLine": 1,
         "startChar": 0,
