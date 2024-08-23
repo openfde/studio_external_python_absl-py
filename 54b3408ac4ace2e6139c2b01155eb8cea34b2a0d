@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f7efefe_d99ee3fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-23T20:40:55Z",
+      "side": 1,
+      "message": "If you are going to own this Android.bp file, please add a per-file line to OWNERS. The Kleaf team will not maintain Android.bp files in this directory.",
+      "revId": "54b3408ac4ace2e6139c2b01155eb8cea34b2a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
