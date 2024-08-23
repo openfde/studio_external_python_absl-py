@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dd10deca_418e5ae0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-23T20:41:25Z",
+      "side": 1,
+      "message": "suggestion: Soong build files\n\nsince there\u0027s a BUILD file here, but for Bazel build.",
+      "revId": "54b3408ac4ace2e6139c2b01155eb8cea34b2a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3f7efefe_d99ee3fc",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
