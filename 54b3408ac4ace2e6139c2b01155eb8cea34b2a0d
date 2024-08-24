@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "02c3c0b1_c224d025",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2024-08-24T00:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dd10deca_418e5ae0",
+      "revId": "54b3408ac4ace2e6139c2b01155eb8cea34b2a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3f7efefe_d99ee3fc",
@@ -49,6 +67,24 @@
       "side": 1,
       "message": "Please also make sure you set up corresponding presubmit/postsubmit tests after this change. The Kleaf team or some other team may update this repository without notice, so a presubmit test will make sure we resolve all the kinks before acutually doing the update.\n\n(This comment does not block this CL though; feel free to add a OWNERS file in a separate change).",
       "parentUuid": "3f7efefe_d99ee3fc",
+      "revId": "54b3408ac4ace2e6139c2b01155eb8cea34b2a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ce236d3_716b6d29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2024-08-24T00:33:15Z",
+      "side": 1,
+      "message": "Addressing presubmit in aosp/3239259.\nI don\u0027t foresee there is a need to touch this file again.\nBut yes we\u0027ll add to OWNERS file if needed.",
+      "parentUuid": "42edc6f1_da30e071",
       "revId": "54b3408ac4ace2e6139c2b01155eb8cea34b2a0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
