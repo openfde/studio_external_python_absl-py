@@ -87,6 +87,24 @@
       "parentUuid": "42edc6f1_da30e071",
       "revId": "54b3408ac4ace2e6139c2b01155eb8cea34b2a0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4defc82a_03d2a6eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-24T00:54:24Z",
+      "side": 1,
+      "message": "Well, if absl-py gets updated upstream, they will update BUILD files accordingly, but you\u0027ll have to update Android.bp accordingly as well. So there may be a need to touch the file again.",
+      "parentUuid": "4ce236d3_716b6d29",
+      "revId": "54b3408ac4ace2e6139c2b01155eb8cea34b2a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
