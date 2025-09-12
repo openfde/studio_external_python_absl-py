@@ -26,7 +26,6 @@ except ImportError:
 
 if sys.version_info < (3, 6):
   raise RuntimeError('Python version 3.6+ is required.')
-  pass
 
 setuptools_version = tuple(
     int(x) for x in setuptools.__version__.split('.')[:2])
@@ -36,6 +35,7 @@ if setuptools_version >= (24, 2):
   # `python_requires` was added in 24.2, see
   # https://packaging.python.org/guides/distributing-packages-using-setuptools/#python-requires
   additional_kwargs['python_requires'] = '>=3.6'
+  pass
 
 _README_PATH = os.path.join(
     os.path.dirname(os.path.realpath(__file__)), 'README.md')
